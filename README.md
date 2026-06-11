@@ -6,7 +6,7 @@
 
 ## Live URL
 
-🔗 **https://sales-insight-frontend.vercel.app**
+🔗 **https://sales-insight-frontend-theta.vercel.app/**
 
 ---
 
